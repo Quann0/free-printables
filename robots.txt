@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://quann0.github.io/free-printables/sitemap.xml
